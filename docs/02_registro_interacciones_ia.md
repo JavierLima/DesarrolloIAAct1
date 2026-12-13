@@ -553,6 +553,26 @@ descomprimió en una carpeta temporal y se le pasaron las pruebas.
 
 ---
 
+## Prompt 18: cerrar el proyecto
+**Fecha:** 14/12/2026 · **Tipo:** documentación
+
+**Alumno:**
+> actualiza el ESTADO.md para cerrar el proyecto
+
+**Asistente:** reescribió `ESTADO.md` como estado de cierre: dónde está cada parte de la entrega (zip, PDF,
+repositorio), el resultado final, el historial de los 18 prompts, los datos locales que no se publican y cómo retomar
+el proyecto si hiciera falta. Corrigió datos que se habían quedado desactualizados: la fecha, el esquema (v4 y no
+v3), los requisitos (RF1–RF18 y RN1–RN13), el número de capturas (18) y los avisos sobre una migración que ya se
+había hecho.
+
+**Archivos creados o cambiados:** `ESTADO.md` y este registro.
+
+**Verificación:** sin cambios de código. Se contrastaron las cifras con los documentos y la carpeta de capturas.
+
+**Valoración del alumno:** *(pendiente)*
+
+---
+
 <!-- PLANTILLA para nuevas entradas (el asistente la rellena tras cada prompt)
 
 ## Prompt N: título corto
