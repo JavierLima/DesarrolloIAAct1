@@ -573,6 +573,23 @@ había hecho.
 
 ---
 
+## Prompt 19: subir el cierre y regenerar el zip
+**Fecha:** 14/12/2026 · **Tipo:** despliegue
+
+**Alumno:**
+> sí, haz el push y regenera el zip
+
+**Asistente:** registró este prompt, hizo commit y `git push` a `origin/main` y regeneró
+`Entrega_DesarrolloIAAct1_JavierLimaSanchez.zip` desde el último commit.
+
+**Archivos creados o cambiados:** este registro, `ESTADO.md` y el `.zip` (fuera del repositorio).
+
+**Verificación:** el commit local y el de GitHub coinciden; el código del `.zip` descomprimido pasa las pruebas.
+
+**Valoración del alumno:** *(pendiente)*
+
+---
+
 <!-- PLANTILLA para nuevas entradas (el asistente la rellena tras cada prompt)
 
 ## Prompt N: título corto

@@ -1,6 +1,6 @@
 # Estado del proyecto: CERRADO
 
-**Cierre:** 14/12/2026, tras el prompt 18.
+**Cierre:** 14/12/2026, tras el prompt 19.
 **Actividad:** *Actividad 1: Desarrollo de aplicaciones con asistentes de IA* (enunciado en `psuiadesoft02_act1.docx`,
 que no se publica).
 
@@ -25,7 +25,7 @@ Todos los puntos del checklist de la rúbrica (`docs/00_indice_y_checklist.md`) 
   documentados en `docs/06_revision_critica.md`.
 - **Documentación (`docs/`):**
   - `01`: requisitos RF1–RF18 y reglas RN1–RN13.
-  - `02`: los 18 prompts, con su texto literal.
+  - `02`: los 19 prompts, con su texto literal.
   - `03`: decisiones D1–D49, todas validadas.
   - `04`: limitaciones L1–L21, análisis de resultados y conclusiones.
   - `05`: el informe.
@@ -52,6 +52,7 @@ Todos los puntos del checklist de la rúbrica (`docs/00_indice_y_checklist.md`) 
 | 16 | Enlace al repositorio destacado en el PDF y `.zip` de entrega. |
 | 17 | Push del PDF nuevo; zip regenerado desde el último commit. |
 | 18 | Cierre del proyecto (este archivo). |
+| 19 | Push del cierre y zip de entrega regenerado. |
 
 ## Datos locales (no están en GitHub ni en el zip)
 
