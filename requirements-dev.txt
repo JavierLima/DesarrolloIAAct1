@@ -1,0 +1,3 @@
+-r requirements.txt
+# Linter y formateador:  ruff check .
+ruff>=0.5
