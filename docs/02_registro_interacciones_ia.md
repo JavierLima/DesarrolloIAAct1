@@ -515,6 +515,27 @@ Después hizo un commit con todo el proyecto y ejecutó los tres comandos.
 
 ---
 
+## Prompt 16: PDF con el enlace al repositorio y .zip de la entrega
+**Fecha:** 14/12/2026 · **Tipo:** despliegue
+
+**Alumno:**
+> REHAZ EL DOCUMENTO PDF Y QUE SALGA EL LINK AL REPOSIOTIRO, DESPUES PREPARA EL ZIP CON TODOS LOS DOCUMENTOS A ENTREGAR
+
+**Asistente:** comprobó que el enlace ya estaba en la portada, pero poco visible. Lo destacó en un recuadro en la
+portada y lo repitió en el anexo de ejecución, con los comandos para clonar el repositorio. Volvió a exportar el PDF
+(12 páginas). Después preparó `Entrega_DesarrolloIAAct1_JavierLimaSanchez.zip` con lo que pide el apartado «Entrega
+final» del enunciado: el informe en PDF, el código fuente, las instrucciones de ejecución y `requirements.txt`.
+
+**Archivos creados o cambiados:** `docs/05_informe_tecnico.md`, `docs/informe_tecnico.pdf`, `.gitignore` (excluye
+los `.zip`), `ESTADO.md`, este registro y el `.zip` (fuera del repositorio).
+
+**Verificación:** el PDF tiene el enlace en las páginas 1 y 12 y se puede pulsar. El código del `.zip` se
+descomprimió en una carpeta temporal y se le pasaron las pruebas.
+
+**Valoración del alumno:** *(pendiente)*
+
+---
+
 <!-- PLANTILLA para nuevas entradas (el asistente la rellena tras cada prompt)
 
 ## Prompt N: título corto

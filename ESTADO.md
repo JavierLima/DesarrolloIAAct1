@@ -1,6 +1,6 @@
 # Estado del proyecto (para reanudar)
 
-**Última actualización:** 13/12/2026, tras el prompt 15 (código subido a GitHub).
+**Última actualización:** 13/12/2026, tras el prompt 16 (PDF con el enlace y .zip de entrega).
 **Actividad:** *Actividad 1: Desarrollo de aplicaciones con asistentes de IA* (enunciado en `psuiadesoft02_act1.docx`).
 
 ## Cómo reanudar
@@ -32,10 +32,11 @@
 | 12–13 | Relevancia de los prompts (no se borró ninguno) y pasos para las capturas. |
 | 14 | Informe final: `docs/05_informe_tecnico.md` y `docs/informe_tecnico.pdf`. |
 | 15 | Código subido a <https://github.com/JavierLima/DesarrolloIAAct1> (sin `instance/` ni el enunciado). |
+| 16 | Enlace destacado en el PDF y `Entrega_DesarrolloIAAct1_JavierLimaSanchez.zip` en la raíz del proyecto. |
 
-**Documentación (`docs/`):** al día hasta el prompt 15.
+**Documentación (`docs/`):** al día hasta el prompt 16.
 - `01`: requisitos RF1–RF16 y reglas RN1–RN11.
-- `02`: los 15 prompts registrados con el texto literal.
+- `02`: los 16 prompts registrados con el texto literal.
 - `03`: decisiones D1–D49.
 - `04`: limitaciones L1–L21, análisis y conclusiones.
 - `06`: revisión crítica del código y estado de cada hallazgo tras el prompt 9.
@@ -46,7 +47,7 @@
 
 ## Qué falta (por orden)
 
-1. **Revisar el PDF** (`docs/informe_tecnico.pdf`) y entregarlo junto con el enlace del repositorio.
+1. **Entregar** `Entrega_DesarrolloIAAct1_JavierLimaSanchez.zip` (raíz del proyecto) o el PDF y el enlace del repositorio.
 2. *(Opcional)* Repetir `08_pytest.png` para que se vea la línea final «103 passed».
 3. Si se cambia algo más, hacer commit y `git push` para que el repositorio quede al día.
 

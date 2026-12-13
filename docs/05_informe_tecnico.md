@@ -5,7 +5,9 @@
 - **Fecha:** 14 de diciembre de 2026
 - **Aplicación:** Club Pádel Ribera, sistema de reservas de pistas
 - **Asistente:** Claude Code (modelo Claude Opus 5.5), en el terminal de PyCharm
-- **Código:** <https://github.com/JavierLima/DesarrolloIAAct1>
+- **Código fuente:** repositorio público en GitHub (también incluido en el `.zip` de la entrega)
+
+> **Repositorio:** [https://github.com/JavierLima/DesarrolloIAAct1](https://github.com/JavierLima/DesarrolloIAAct1)
 
 ---
 
@@ -241,6 +243,14 @@ funcionalidades nuevas y corregir los hallazgos de uno en uno.
 petición del alumno (prompt 11), a partir de los hechos del registro, y el alumno los dio por buenos.*
 
 ## Anexo: instrucciones de ejecución
+
+**Código fuente:** [https://github.com/JavierLima/DesarrolloIAAct1](https://github.com/JavierLima/DesarrolloIAAct1)
+(también en la carpeta `codigo/` del `.zip` de la entrega).
+
+```
+git clone https://github.com/JavierLima/DesarrolloIAAct1.git
+cd DesarrolloIAAct1
+```
 
 ```
 python -m venv .venv
