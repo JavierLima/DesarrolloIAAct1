@@ -1,6 +1,6 @@
 # Estado del proyecto (para reanudar)
 
-**Última actualización:** 13/12/2026, tras el prompt 16 (PDF con el enlace y .zip de entrega).
+**Última actualización:** 13/12/2026, tras el prompt 17 (repositorio al día y .zip de entrega).
 **Actividad:** *Actividad 1: Desarrollo de aplicaciones con asistentes de IA* (enunciado en `psuiadesoft02_act1.docx`).
 
 ## Cómo reanudar
@@ -34,9 +34,9 @@
 | 15 | Código subido a <https://github.com/JavierLima/DesarrolloIAAct1> (sin `instance/` ni el enunciado). |
 | 16 | Enlace destacado en el PDF y `Entrega_DesarrolloIAAct1_JavierLimaSanchez.zip` en la raíz del proyecto. |
 
-**Documentación (`docs/`):** al día hasta el prompt 16.
+**Documentación (`docs/`):** al día hasta el prompt 17.
 - `01`: requisitos RF1–RF16 y reglas RN1–RN11.
-- `02`: los 16 prompts registrados con el texto literal.
+- `02`: los 17 prompts registrados con el texto literal.
 - `03`: decisiones D1–D49.
 - `04`: limitaciones L1–L21, análisis y conclusiones.
 - `06`: revisión crítica del código y estado de cada hallazgo tras el prompt 9.

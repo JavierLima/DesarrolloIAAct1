@@ -536,6 +536,23 @@ descomprimió en una carpeta temporal y se le pasaron las pruebas.
 
 ---
 
+## Prompt 17: subir el PDF nuevo a GitHub
+**Fecha:** 14/12/2026 · **Tipo:** despliegue
+
+**Alumno:**
+> sí, haz el push
+
+**Asistente:** registró este prompt, hizo commit y `git push` a `origin/main`, y volvió a generar el `.zip` desde el
+último commit para que coincida con el repositorio.
+
+**Archivos creados o cambiados:** este registro, `ESTADO.md` y el `.zip` (fuera del repositorio).
+
+**Verificación:** el commit local y el de GitHub coinciden (`git ls-remote`); pruebas del código del `.zip`.
+
+**Valoración del alumno:** *(pendiente)*
+
+---
+
 <!-- PLANTILLA para nuevas entradas (el asistente la rellena tras cada prompt)
 
 ## Prompt N: título corto
